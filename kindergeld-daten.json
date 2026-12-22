@@ -1,0 +1,558 @@
+{
+  "version": 3,
+  "stand": "2026-12-04",
+  "quelle": "Bundesagentur für Arbeit – Familienkasse, Auszahlungstermine 2026 und 2027",
+  "quelleURL": "https://www.arbeitsagentur.de/familie-und-kinder/auszahlungstermine",
+  "betraege": {
+    "kindergeldProKind": 259,
+    "kindergeldJahr": 2026,
+    "kinderzuschlagMax": 297,
+    "kizMindesteinkommenPaar": 900,
+    "kizMindesteinkommenAlleinerziehend": 600,
+    "kizAnrechnungElterneinkommen": 0.45,
+    "kizAnrechnungKindeseinkommen": 0.45,
+    "regelbedarfAlleinstehend": 563,
+    "regelbedarfPaarProPerson": 506,
+    "regelbedarfKind0bis5": 357,
+    "regelbedarfKind6bis13": 390,
+    "regelbedarfKind14bis17": 471,
+    "regelbedarfKind18bis24": 451
+  },
+  "jahre": [
+    {
+      "jahr": 2026,
+      "veroeffentlicht": true,
+      "termine": {
+        "0": [
+          8,
+          4,
+          4,
+          8,
+          6,
+          3,
+          3,
+          5,
+          3,
+          5,
+          4,
+          3
+        ],
+        "1": [
+          8,
+          6,
+          5,
+          9,
+          7,
+          8,
+          6,
+          6,
+          7,
+          6,
+          5,
+          4
+        ],
+        "2": [
+          9,
+          10,
+          6,
+          13,
+          8,
+          9,
+          7,
+          7,
+          8,
+          8,
+          6,
+          7
+        ],
+        "3": [
+          13,
+          12,
+          9,
+          14,
+          12,
+          10,
+          9,
+          10,
+          10,
+          9,
+          10,
+          8
+        ],
+        "4": [
+          14,
+          13,
+          10,
+          15,
+          13,
+          12,
+          10,
+          12,
+          11,
+          12,
+          11,
+          9
+        ],
+        "5": [
+          15,
+          16,
+          11,
+          16,
+          18,
+          15,
+          13,
+          14,
+          15,
+          13,
+          12,
+          10
+        ],
+        "6": [
+          16,
+          17,
+          12,
+          17,
+          19,
+          16,
+          14,
+          17,
+          16,
+          15,
+          13,
+          11
+        ],
+        "7": [
+          19,
+          18,
+          16,
+          20,
+          20,
+          17,
+          17,
+          18,
+          17,
+          16,
+          16,
+          14
+        ],
+        "8": [
+          22,
+          19,
+          17,
+          21,
+          21,
+          18,
+          20,
+          19,
+          18,
+          19,
+          17,
+          15
+        ],
+        "9": [
+          23,
+          20,
+          20,
+          23,
+          22,
+          22,
+          21,
+          21,
+          21,
+          20,
+          20,
+          16
+        ]
+      }
+    },
+    {
+      "jahr": 2027,
+      "veroeffentlicht": true,
+      "termine": {
+        "0": [
+          8,
+          3,
+          3,
+          5,
+          5,
+          3,
+          5,
+          4,
+          3,
+          5,
+          4,
+          3
+        ],
+        "1": [
+          11,
+          5,
+          4,
+          8,
+          10,
+          8,
+          6,
+          6,
+          7,
+          6,
+          5,
+          6
+        ],
+        "2": [
+          12,
+          9,
+          5,
+          12,
+          11,
+          9,
+          7,
+          9,
+          8,
+          8,
+          8,
+          7
+        ],
+        "3": [
+          14,
+          11,
+          8,
+          13,
+          12,
+          10,
+          9,
+          10,
+          10,
+          11,
+          10,
+          8
+        ],
+        "4": [
+          15,
+          12,
+          9,
+          14,
+          13,
+          14,
+          12,
+          12,
+          13,
+          12,
+          11,
+          9
+        ],
+        "5": [
+          18,
+          15,
+          10,
+          15,
+          14,
+          15,
+          13,
+          16,
+          15,
+          13,
+          12,
+          10
+        ],
+        "6": [
+          19,
+          16,
+          11,
+          16,
+          19,
+          16,
+          15,
+          17,
+          16,
+          15,
+          15,
+          13
+        ],
+        "7": [
+          22,
+          17,
+          15,
+          20,
+          24,
+          17,
+          16,
+          18,
+          17,
+          18,
+          16,
+          14
+        ],
+        "8": [
+          25,
+          18,
+          16,
+          21,
+          25,
+          18,
+          19,
+          19,
+          20,
+          19,
+          19,
+          15
+        ],
+        "9": [
+          26,
+          19,
+          19,
+          22,
+          26,
+          22,
+          20,
+          20,
+          21,
+          20,
+          22,
+          16
+        ]
+      }
+    }
+  ],
+  "formblaetter": [
+    {
+      "id": "kg1",
+      "nummer": "KG 1",
+      "titel": "Antrag auf Kindergeld",
+      "wann": "Nach der Geburt oder wenn du zum ersten Mal Kindergeld beantragst.",
+      "unterlagen": [
+        "Geburtsurkunde des Kindes (Original oder beglaubigte Kopie)",
+        "Steuer-Identifikationsnummer des Kindes",
+        "Steuer-Identifikationsnummer der antragstellenden Person",
+        "Anlage Kind für jedes Kind"
+      ],
+      "frist": "Rückwirkend werden nur 6 Monate ausgezahlt – nicht liegen lassen."
+    },
+    {
+      "id": "anlage-kind",
+      "nummer": "Anlage Kind",
+      "titel": "Angaben zu einem einzelnen Kind",
+      "wann": "Immer zusätzlich zum KG 1 – für jedes Kind ein eigenes Blatt.",
+      "unterlagen": [
+        "Geburtsurkunde",
+        "Steuer-ID des Kindes",
+        "Bei Kindern über 18: Nachweis über Ausbildung, Studium oder Dienst"
+      ],
+      "frist": "Zusammen mit dem Hauptantrag einreichen."
+    },
+    {
+      "id": "kg1-volljaehrig",
+      "nummer": "Anlage Kind (ab 18)",
+      "titel": "Weiterzahlung nach dem 18. Geburtstag",
+      "wann": "Sobald das Kind 18 wird. Ohne Nachweis stellt die Familienkasse die Zahlung automatisch ein.",
+      "unterlagen": [
+        "Ausbildungsvertrag oder Schulbescheinigung",
+        "Immatrikulationsbescheinigung bei Studium",
+        "Bescheinigung über FSJ / FÖJ / Bundesfreiwilligendienst",
+        "Bei Arbeitsuche: Meldung bei der Agentur für Arbeit"
+      ],
+      "frist": "Am besten 2 Monate vor dem 18. Geburtstag einreichen."
+    },
+    {
+      "id": "kg1a",
+      "nummer": "Anlage Ausland",
+      "titel": "Kind oder Elternteil im Ausland",
+      "wann": "Wenn ein Elternteil oder das Kind im EU-Ausland lebt oder dort arbeitet.",
+      "unterlagen": [
+        "Nachweis über den Wohnsitz im Ausland",
+        "Bescheinigung E 411 / Formular über ausländische Familienleistungen"
+      ],
+      "frist": "Bearbeitung dauert deutlich länger – früh einreichen."
+    },
+    {
+      "id": "kiz",
+      "nummer": "KiZ 1",
+      "titel": "Antrag auf Kinderzuschlag",
+      "wann": "Wenn dein Einkommen für dich reicht, aber nicht für die Kinder.",
+      "unterlagen": [
+        "Einkommensnachweise der letzten 6 Monate",
+        "Mietvertrag und aktueller Nachweis über Miete und Heizkosten",
+        "Kontoauszüge",
+        "Kindergeldbescheid"
+      ],
+      "frist": "Wird ab dem Monat des Antrags bewilligt – nicht rückwirkend."
+    },
+    {
+      "id": "aenderung",
+      "nummer": "Veränderungsmitteilung",
+      "titel": "Änderung der Verhältnisse melden",
+      "wann": "Umzug, neue Bankverbindung, Kind zieht aus, Ausbildung endet oder wechselt.",
+      "unterlagen": [
+        "Formloses Schreiben oder Formular KG 45",
+        "Beleg zur Änderung (z. B. Kündigung des Ausbildungsvertrags)"
+      ],
+      "frist": "Unverzüglich – sonst drohen Rückforderungen."
+    }
+  ],
+  "bescheidRegeln": [
+    {
+      "id": "aufhebung",
+      "muster": [
+        "aufhebung",
+        "aufgehoben",
+        "hebe ich",
+        "wird aufgehoben"
+      ],
+      "titel": "Die Festsetzung wurde aufgehoben",
+      "erklaerung": "Die Familienkasse zahlt das Kindergeld für dieses Kind ab dem genannten Monat nicht mehr. Das passiert fast immer, weil ein Nachweis fehlt – zum Beispiel nach dem 18. Geburtstag.",
+      "aktion": "Prüfe das genannte Datum. Wenn das Kind weiter in Ausbildung oder Studium ist, reiche sofort die Bescheinigung nach – die Zahlung wird dann rückwirkend wieder aufgenommen.",
+      "dringend": true
+    },
+    {
+      "id": "erstattung",
+      "muster": [
+        "erstattung",
+        "zu erstatten",
+        "überzahlt",
+        "rückforderung",
+        "zurückzuzahlen"
+      ],
+      "titel": "Du sollst Geld zurückzahlen",
+      "erklaerung": "Die Familienkasse hat für einen Zeitraum Kindergeld gezahlt, auf das kein Anspruch bestand, und fordert diesen Betrag zurück.",
+      "aktion": "Zahle nicht sofort. Prüfe den Zeitraum. Du kannst innerhalb eines Monats Einspruch einlegen und du kannst Ratenzahlung oder einen Erlass beantragen.",
+      "dringend": true
+    },
+    {
+      "id": "festsetzung",
+      "muster": [
+        "festgesetzt",
+        "festsetzung",
+        "wird kindergeld",
+        "bewilligt"
+      ],
+      "nichtWenn": [
+        "aufhebung",
+        "erstattung"
+      ],
+      "titel": "Kindergeld wurde bewilligt",
+      "erklaerung": "Gute Nachricht: Für das genannte Kind wird ab dem angegebenen Monat Kindergeld gezahlt.",
+      "aktion": "Nichts zu tun. Prüfe nur, ob Betrag und Zeitraum stimmen, und trage die Endziffer deiner Kindergeldnummer in der App ein.",
+      "dringend": false
+    },
+    {
+      "id": "mitwirkung",
+      "muster": [
+        "mitwirkung",
+        "unterlagen",
+        "nachweis",
+        "innerhalb von",
+        "bitte reichen sie"
+      ],
+      "titel": "Es fehlen Unterlagen",
+      "erklaerung": "Die Familienkasse braucht noch etwas von dir und hat dafür eine Frist gesetzt. Läuft die Frist ab, wird die Zahlung eingestellt.",
+      "aktion": "Suche im Brief das Datum der Frist und reiche die genannten Unterlagen vorher ein – notfalls unvollständig mit einer kurzen Erklärung.",
+      "dringend": true
+    },
+    {
+      "id": "einspruch",
+      "muster": [
+        "einspruch",
+        "rechtsbehelf",
+        "rechtsbehelfsbelehrung"
+      ],
+      "titel": "Du kannst Einspruch einlegen",
+      "erklaerung": "Jeder Bescheid enthält eine Rechtsbehelfsbelehrung. Sie sagt dir, dass du einen Monat Zeit hast, dem Bescheid zu widersprechen.",
+      "aktion": "Wenn du mit der Entscheidung nicht einverstanden bist: formloses Schreiben mit Kindergeldnummer, „Hiermit lege ich Einspruch ein“ und Begründung – innerhalb eines Monats.",
+      "dringend": false
+    },
+    {
+      "id": "weiterzahlung18",
+      "muster": [
+        "vollendung des 18",
+        "18. lebensjahr",
+        "volljährig"
+      ],
+      "titel": "Es geht um den 18. Geburtstag",
+      "erklaerung": "Mit 18 endet der automatische Anspruch. Danach wird nur weitergezahlt, wenn das Kind in Ausbildung, Studium, einem Freiwilligendienst ist oder arbeitsuchend gemeldet ist.",
+      "aktion": "Reiche die passende Bescheinigung ein. Lege in der App das Kind mit Geburtsdatum an – dann erinnert sie dich 60 Tage vorher.",
+      "dringend": true
+    },
+    {
+      "id": "kontoaenderung",
+      "muster": [
+        "bankverbindung",
+        "iban",
+        "konto"
+      ],
+      "titel": "Es geht um deine Bankverbindung",
+      "erklaerung": "Der Bescheid nennt das Konto, auf das gezahlt wird, oder fordert dich auf, eine neue Bankverbindung mitzuteilen.",
+      "aktion": "Prüfe die IBAN. Stimmt sie nicht, melde die Änderung sofort – sonst kommt die nächste Zahlung nicht an.",
+      "dringend": false
+    }
+  ],
+  "leistungen": [
+    {
+      "id": "elterngeld",
+      "titel": "Elterngeld",
+      "kurz": "Ersetzt einen Teil des Einkommens, wenn du nach der Geburt weniger oder gar nicht arbeitest.",
+      "punkte": [
+        "Basiselterngeld: 65–100 % des wegfallenden Nettoeinkommens, mindestens 300 €, höchstens 1.800 € im Monat.",
+        "ElterngeldPlus: die Hälfte des Betrags, dafür doppelt so lange – lohnt sich, wenn du in Teilzeit arbeitest.",
+        "Antrag bei der Elterngeldstelle, nicht bei der Familienkasse.",
+        "Nur 3 Monate rückwirkend – also gleich nach der Geburt beantragen."
+      ]
+    },
+    {
+      "id": "unterhaltsvorschuss",
+      "titel": "Unterhaltsvorschuss",
+      "kurz": "Springt ein, wenn der andere Elternteil keinen oder zu wenig Unterhalt zahlt.",
+      "punkte": [
+        "Für Alleinerziehende, deren Kind beim anderen Elternteil keinen Unterhalt bekommt.",
+        "Bis 17 Jahre möglich; ab 12 Jahren nur, wenn kein Bürgergeld bezogen wird oder das eigene Einkommen mindestens 600 € brutto beträgt.",
+        "Antrag beim Jugendamt der Stadt oder des Landkreises.",
+        "Das Kindergeld wird auf die Leistung angerechnet."
+      ]
+    },
+    {
+      "id": "kinderzuschlag",
+      "titel": "Kinderzuschlag (KiZ)",
+      "kurz": "Bis zu 297 € pro Kind zusätzlich zum Kindergeld – für Familien mit kleinem Einkommen.",
+      "punkte": [
+        "Voraussetzung: mindestens 900 € brutto (Paare) bzw. 600 € (Alleinerziehende) im Monat.",
+        "Wer KiZ bekommt, ist automatisch von Kita-Gebühren befreit und bekommt das Bildungspaket.",
+        "Antrag online bei der Familienkasse – gilt ab dem Monat des Antrags.",
+        "Schätze deinen Anspruch mit dem Rechner in dieser App."
+      ]
+    },
+    {
+      "id": "kinderfreibetrag",
+      "titel": "Kinderfreibetrag",
+      "kurz": "Steuerliche Alternative zum Kindergeld – das Finanzamt prüft automatisch, was günstiger ist.",
+      "punkte": [
+        "Du musst nichts beantragen: Die „Günstigerprüfung“ läuft mit der Steuererklärung automatisch.",
+        "Bei höheren Einkommen bringt der Freibetrag mehr als das ausgezahlte Kindergeld.",
+        "Das gezahlte Kindergeld wird dann verrechnet."
+      ]
+    },
+    {
+      "id": "bildungspaket",
+      "titel": "Bildung und Teilhabe",
+      "kurz": "Zuschüsse für Schulausflüge, Mittagessen, Nachhilfe und Vereinsbeiträge.",
+      "punkte": [
+        "Automatisch möglich, wenn du Kinderzuschlag, Wohngeld oder Bürgergeld bekommst.",
+        "15 € im Monat für Sport, Musik oder Ferienfreizeit.",
+        "174 € im Jahr für Schulbedarf.",
+        "Antrag beim Jobcenter oder der Kommune."
+      ]
+    }
+  ],
+  "elterngeld": {
+    "ersatzrate": 0.67,
+    "ersatzrateMin": 0.65,
+    "untereGrenze": 1000,
+    "obereGrenze": 1200,
+    "mindestbetrag": 300,
+    "hoechstbetrag": 1800,
+    "bemessungMax": 2770,
+    "geschwisterbonusProzent": 0.1,
+    "geschwisterbonusMin": 75,
+    "mehrlingszuschlag": 300,
+    "einkommensgrenze": 175000,
+    "basisMonate": 12,
+    "partnerMonate": 2,
+    "reformHinweis": true
+  }
+}
